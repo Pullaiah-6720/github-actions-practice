@@ -4,9 +4,15 @@ jobs:
   job-1:
     runs-on: ubuntu-latest
     steps:
-    - name: hostname
-      run: hostname
-    - run: uname -a
-    - run: date
-    - run: df -l
+    - name: information of system
+      run: |
+        uname
+        uname -a
+        hostname
+        du -h
+        df -h
+        free -h
+        top
+        du -sh
+        ls -la
       
