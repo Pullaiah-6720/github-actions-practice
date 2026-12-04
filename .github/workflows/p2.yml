@@ -1,12 +1,15 @@
-name: test-flow
-on: push
+name: first-ga-wf
+on: workflow_dispatch
 jobs:
   job-1:
     runs-on: ubuntu-latest
     steps:
-      - name: welcome msg
-        run: echo "this is first job"
       - name: hostname
         run: hostname
       - name: user-name
-        run: uname
+        run: uname -a
+      - name: time
+        run: time
+      - name: datte
+        run: date
+      
