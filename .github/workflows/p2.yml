@@ -6,10 +6,7 @@ jobs:
     steps:
       - name: hostname
         run: hostname
-      - name: user-name
         run: uname -a
-      - name: time
-        run: time
-      - name: datte
         run: date
+        run: df -l
       
