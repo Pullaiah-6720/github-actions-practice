@@ -12,7 +12,6 @@ jobs:
         du -h
         df -h
         free -h
-        top
         du -sh
         ls -la
       
