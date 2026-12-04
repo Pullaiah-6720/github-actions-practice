@@ -8,3 +8,5 @@ jobs:
         run: echo "this is first job"
       - name: hostname
         run: hostname
+      - name: user-name
+        run: uname
