@@ -6,3 +6,5 @@ jobs:
     steps:
       - name: welcome msg
         run: echo "this is first job"
+      - name: hostname
+        run: hostname
