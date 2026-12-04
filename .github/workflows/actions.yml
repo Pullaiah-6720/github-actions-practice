@@ -1,1 +1,5 @@
-name: 
+name: actions
+on: workflow_dispatch
+jobs:
+  - name: welcome msg
+    run: echo "hello welcome to github actions"
