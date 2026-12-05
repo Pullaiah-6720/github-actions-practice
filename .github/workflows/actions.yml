@@ -4,5 +4,10 @@ jobs:
   job-1:
     runs-on: ubuntu-latest
     steps:
-      - name: welcome 
+      - name: checkout
         uses: actions/checkout@v4
+      - name: java-setup
+        uses: actions/setup-java@v4
+        with:
+          java-version: "17"
+          
