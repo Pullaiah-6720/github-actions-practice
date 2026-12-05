@@ -1,6 +1,11 @@
 name: depends
 on: push
 jobs:
+  chek:
+    runs-on: ubuntu-latest
+    steps:
+      - name: hello
+        run: echo "print"
   test:
     needs: chot
     runs-on: ubuntu-latest
