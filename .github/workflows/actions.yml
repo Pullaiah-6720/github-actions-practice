@@ -4,5 +4,5 @@ jobs:
   job-1:
     runs-on: ubuntu-latest
     steps:
-      - name: welcome msg
+      - name: welcome 
         uses: actions/checkout@v4
