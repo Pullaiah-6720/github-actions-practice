@@ -5,4 +5,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: welcome msg
-        run: echo "hello welcome to github actions"
+        uses: actions/checkout@v4
