@@ -1,12 +1,17 @@
 name: depends
 on: push
 jobs:
-  job-1:
+  chot:
     runs-on: ubuntu-latest
     steps:
       - name: checkout
-        run: echo "checkout git rep"
-      - name: test
-        run: echo "print tested"
+        run: echo "checkout git repo"
+  test:
+    needs: chot
+    runs-on: ubuntu-latest
+    steps:
+      - name: testing
+        run: echo "tested"
+
         
     
