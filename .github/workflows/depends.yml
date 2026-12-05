@@ -6,5 +6,7 @@ jobs:
     steps:
       - name: checkout
         run: echo "checkout git rep"
+      - name: test
+        run: echo "print tested"
         
     
