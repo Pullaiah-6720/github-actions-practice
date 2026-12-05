@@ -1,0 +1,10 @@
+name: depends
+on: push
+jobs:
+  job-1:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout
+        run: echo "checkout git rep"
+        
+    
