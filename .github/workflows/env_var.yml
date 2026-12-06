@@ -9,7 +9,7 @@ on:
         options:
           - dev
           - uat
-          -prod
+          - prod
         
 jobs:
   w_l:
