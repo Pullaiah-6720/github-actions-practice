@@ -1,9 +1,11 @@
 name: envirement_variables
-on: workflow_dispatch
+on: push
 env:
   env: "test mode"
 jobs:
   w_l:
+    env:
+      env: "dev"
     runs-on: ubuntu-latest
     steps:
       - name: firstline
