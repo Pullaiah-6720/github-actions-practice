@@ -23,4 +23,8 @@ jobs:
         run: echo "crrent env is ${{inputs.environment}}"
       - name: tag number
         run: echo "tag number is ${{inputs.artifact_tag}}"
-        
+      - name: using context variables
+        run: |
+          echo "this workflow triggered by ${{ github.actor}}
+          echo "the repo name is ${{  github.repository}}
+
