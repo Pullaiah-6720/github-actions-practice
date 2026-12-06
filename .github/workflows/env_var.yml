@@ -1,5 +1,5 @@
 name: envirement_variables
-on: push
+on: workflow_dispatch
 env:
   env: "test mode"
 jobs:
@@ -10,5 +10,7 @@ jobs:
     steps:
       - name: firstline
         env:
-          env: "uat"
-        run: echo "crrent env is $env"
+          description: "write envirment name"
+          required: true
+        run: echo "crrent env is ${{inputs.env}}"
+        
