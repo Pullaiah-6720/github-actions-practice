@@ -8,7 +8,7 @@ jobs:
       env: "dev"
     runs-on: ubuntu-latest
     steps:
-      env:
-        env: "uat"
       - name: firstline
+        env:
+          env: "uat"
         run: echo "crrent env is $env"
