@@ -1,7 +1,7 @@
 name: envirement_variables
 on: workflow_dispatch
 env:
-  description: enter env name
+  description: "enter env name"
   required: true
   default: dev
 jobs:
@@ -9,5 +9,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: firstline
-        run: echo "crrent env is ${{inputs.env}}"
+        run: echo "crrent env is ${{inputs.environment}}"
         
