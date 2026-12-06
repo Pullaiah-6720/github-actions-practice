@@ -10,6 +10,10 @@ on:
           - dev
           - uat
           - prod
+      artifact_tag:
+        description: select git tag to deploy
+        required: true
+
         
 jobs:
   w_l:
@@ -17,4 +21,6 @@ jobs:
     steps:
       - name: firstline
         run: echo "crrent env is ${{inputs.environment}}"
+      - name: tag number
+        run: echo "tag number is ${{inputs.artifact_tag}}"
         
