@@ -5,6 +5,11 @@ on:
       environment:
         description: "enter env name"
         required: true
+        type: choice
+        options:
+          - dev
+          - uat
+          -prod
         
 jobs:
   w_l:
