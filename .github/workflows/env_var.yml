@@ -1,10 +1,10 @@
 name: envirement_variables
 on: workflow_dispatch
 env:
-  env = "test mode"
+  envv = "test mode"
 jobs:
   w_l:
     runs-on: ubuntu-latest
     steps:
       - name: firstline
-        run: echo "crrent env is $env"
+        run: echo "crrent env is $envv"
