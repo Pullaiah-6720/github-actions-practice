@@ -9,5 +9,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: firstline
-        run: echo "crrent env is ${{inputs.environment}}"
+        run: echo "crrent env is ${{inputs.env}}"
         
