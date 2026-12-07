@@ -9,4 +9,4 @@ jobs:
         run: echo "version=1.0" >> $GITHUB_OUTPUT
 
       - name: taking version from step_1
-        run: echo "this is version ${{steps.step_1.version}}"
+        run: echo "this is version ${{steps.step_1.outputs.version}}"
