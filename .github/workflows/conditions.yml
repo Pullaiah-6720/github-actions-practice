@@ -1,0 +1,12 @@
+name: step_level
+on: push
+jobs:
+  output:
+    runs-on: ubuntu-latest
+    steps:
+      - name: giving value 
+        id: step_1
+        run: echo "version=1.0" >> $GITHUB_OUTPUT
+
+      - name: taking version from step_1
+        run: echo "this is version ${{steps.step_1.version}}"
