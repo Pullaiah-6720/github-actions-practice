@@ -1,12 +1,20 @@
 name: step_level
 on: push
 jobs:
-  output:
+  job-1:
+    outputs:
+      version: ${{steps.step_1.outputs.version}}
     runs-on: ubuntu-latest
     steps:
       - name: giving value 
         id: step_1
         run: echo "version=1.0" >> $GITHUB_OUTPUT
+  job-2:
+    needs: job-1
+    runs-on: ubuntu-latest
+    steps:
+      - name: printing from job-1
+        run: echo " version is ${{needs.job-1.outputs.version}}"
+    
 
-      - name: taking version from step_1
-        run: echo "this is version ${{steps.step_1.outputs.version}}"
+      
