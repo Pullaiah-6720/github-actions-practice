@@ -11,7 +11,7 @@ jobs:
 
   failure_notification:
     needs: build
-    if: failure()
+    if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Send failure notification
