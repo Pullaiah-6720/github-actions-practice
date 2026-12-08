@@ -24,7 +24,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: run if branch is main
-        if: github.actor=='Pullaiah' || github.actor=='Pullaiah-6720'
+        if: github.actor=='Pullaiah-6720' && github.actor=='Pullaiah-6720'
         run: echo "this is main ${{github.ref}}"
       
       
