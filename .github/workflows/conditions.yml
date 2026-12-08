@@ -1,5 +1,10 @@
 name: step_level
-on: push
+on: 
+  push:
+    branches:
+      - main
+      - dev
+    
 jobs:
   job-1:
     outputs:
@@ -15,6 +20,14 @@ jobs:
     steps:
       - name: printing from job-1
         run: echo " version is ${{needs.job-1.outputs.version}}"
+
+  job-3:
+    runs-on: ubuntu-latest
+    steps:
+      - name: run if branch is main
+        if: github.ref=='ref/heads/main'
+        run: echo "this is main ${{github.ref}}"
+      
     
 
       
